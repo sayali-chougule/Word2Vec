@@ -1,0 +1,86 @@
+\title{CS 614 - Applications of Machine Learning }
+\author{
+Programming Assignment 5\\
+Word2Vec\\
+Winter 2026
+}
+\date{}
+\documentclass[12pt]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{comment}
+\usepackage{amsmath}
+\usepackage{verbatim}
+\usepackage{multirow}  %% To have multirows in table
+\includecomment{versionB}
+\usepackage{listings}
+%\excludecomment{versionB}
+
+\usepackage{xcolor}
+\usepackage{hyperref}
+\newcommand\red[1]{\textcolor{red}{#1}} % add \red{} command 
+
+
+\begin{document}
+\maketitle
+
+
+\section*{Introduction}
+In this assignment we'll play around with training a Word2Vec model.\\
+
+\noindent
+We will generally follow the following article/tutorial: https://towardsdatascience.com/word2vec-with-pytorch-implementing-original-paper-2cd7040120b0/
+
+\section*{Grading}
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{|l|l|}
+\hline
+Proper Submission & 2pts\\
+Can run notebook & 2pts\\
+Notebook produces same results as in technical document & 2pts\\
+Reasonable results & 2pts\\
+Techincal document contains requested information & 2pts\\
+\hline
+\end{tabular}
+\caption{Grading Rubric}
+\end{center}
+\end{table}
+
+\newpage
+\newpage
+\section{Technical Document}
+Work your way through the Jupyter notebook.  This technical report will include
+\begin{enumerate}
+\item Description of the dataset you created, including
+	\begin{itemize}
+	\item Number of sentences.
+	\item Number of unique words
+	\item Examples of sentences.
+	\end{itemize}
+\item Hyperparameter design choices, including:
+	\begin{itemize}
+	\item Window size
+	\item Embedded dimension
+	\item Number of training epochs
+	\item Loss function, optimizer, and any related hyperparameters.
+	\item Any additional design choices.
+	\end{itemize}
+\item Results, including:
+	\begin{itemize}
+	\item Trainng plot.
+	\item Results of some similar word tests.
+	\end{itemize}
+\end{enumerate}
+	
+\section{Submission}
+Submit to BBlearn the following:
+\begin{itemize}
+\item Your completed Jupyter Notebook.
+\item A PDF of your technical document
+\end{itemize}
+
+
+\end{document}
+
